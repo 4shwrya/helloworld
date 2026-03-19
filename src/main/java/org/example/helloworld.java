@@ -2,14 +2,14 @@ package org.example;
 
 public class helloworld {
     public static void main(String[] args) {
-        String name;
 
-        if (args.length > 0) {
-            name = args[0];
+        if (args.length == 0) {
+            System.out.println("Hello World");
         } else {
-            name = "World";
+            System.out.print("Hello ");
+            for (String name : args) {
+                System.out.print(name + " ");
+            }
         }
-
-        System.out.println("Hello " + name);
     }
 }
