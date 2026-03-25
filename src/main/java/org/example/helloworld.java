@@ -6,11 +6,16 @@ public class helloworld {
         if (args.length == 0) {
             System.out.println("Hello, World!");
         } else {
-            System.out.print("Hello, ");
+            StringBuilder output = new StringBuilder("Hello, ");
+
             for (String name : args) {
-                System.out.print(name + " ");
+                output.append(name).append(" ");
             }
-            System.out.println();
+
+            // Remove trailing space
+            output.setLength(output.length() - 1);
+
+            System.out.println(output);
         }
     }
 }
